@@ -59,6 +59,13 @@ public class Article {
         this.title = title;
     }
 
+    public Article(String title, String content, String author, LocalDateTime publishedAt) {
+        this.title = title;
+        this.content = content;
+        this.author = author;
+        this.publishedAt = publishedAt;
+    }
+
     protected Article() {
     }
 }
